@@ -1,0 +1,51 @@
+[
+  {
+    "title": "Ninja BN751 Professional Plus DUO Blender",
+    "description": "",
+    "image": "https://m.media-amazon.com/images/I/611fTyu1SPL.__AC_SX300_SY300_QL70_FMwebp_.jpg",
+    "affiliateLink": "https://example.com/smartwatch",
+    "category": "Home & Kitchen"
+  },
+  {
+    "title": "Vitamix Propel 510 Blender",
+    "description": "",
+    "image": "https://m.media-amazon.com/images/I/81N4ju5zf7L._AC_SX679_.jpg",
+    "affiliateLink": "https://example.com/headphones",
+    "category": "Home & Kitchen"
+  },
+  {
+    "title": "BVitamix 48-ounce Stainless Steel Blending Container",
+    "description": "",
+    "image": "https://m.media-amazon.com/images/I/718Q2ba-kaL.__AC_SX300_SY300_QL70_FMwebp_.jpg",
+    "affiliateLink": "https://example.com/speaker",
+    "category": "Home & Kitchen"
+  },
+  {
+    "title": "Ninja Detect Power Blender Pro +",
+    "description": "",
+    "image": "https://m.media-amazon.com/images/I/81O2cutpFCL._AC_SX679_.jpg",
+    "affiliateLink": "https://example.com/fitness-band",
+    "category": "Home & Kitchen"
+  },
+  {
+    "title": "Ninja BN801 Professional Plus",
+    "description": "Stylish and durable laptop bag for daily use.",
+    "image": "https://m.media-amazon.com/images/I/81sjJMsIhOL._AC_SX679_.jpg",
+    "affiliateLink": "https://example.com/laptop-bag",
+    "category": "Home & Kitchen"
+  },
+  {
+    "title": "Ninja Blenders",
+    "description": "",
+    "image": "https://m.media-amazon.com/images/I/81vaif8cb6L.__AC_SX300_SY300_QL70_FMwebp_.jpg",
+    "affiliateLink": "https://example.com/gaming-mouse",
+    "category": "Home & Kitchen"
+  },
+  {
+    "title": "Others",
+    "description": "Others",
+    "image": "https://m.media-amazon.com/images/I/81vaif8cb6L.__AC_SX300_SY300_QL70_FMwebp_.jpg",
+    "affiliateLink": "https://example.com/gaming-mouse",
+    "category": "Others"
+  }
+]

@@ -1,0 +1,120 @@
+[
+  {
+    "title": "title1",
+    "desc": "There is no description for this product.",
+    "subDesc": "There is no sub description for this.",
+    "img": {
+      "1st": "https://m.media-amazon.com/images/I/71wghm533gL._AC_SX679_.jpg",
+      "2nd": "https://m.media-amazon.com/images/I/71ZxnKZiPBL._AC_SX679_.jpg"
+    },
+    "affiliateLink":"https://www.amazon.com"
+  },
+  {
+    "title": "title2",
+    "desc": "There is no description for this product.",
+    "img": {
+      "1st": "https://m.media-amazon.com/images/I/71ZxnKZiPBL._AC_SX679_.jpg",
+      "2nd": "https://m.media-amazon.com/images/I/71wghm533gL._AC_SX679_.jpg"
+    },
+    "affiliateLink": "https://www.amazon.com"
+  },
+  {
+    "title": "title3",
+    "desc": "There is no description for this product.",
+    "img": {
+      "1st": "",
+      "2nd": ""
+    },
+    "affiliateLink": "https://www.amazon.com"
+  },
+  {
+    "title": "title4",
+    "desc": "There is no description for this product.",
+    "img": {
+      "1st": "",
+      "2nd": ""
+    },
+    "affiliateLink": "https://www.amazon.com"
+  },
+  {
+    "title": "title5",
+    "desc": "There is no description for this product.",
+    "img": {
+      "1st": "",
+      "2nd": ""
+    },
+    "affiliateLink": "https://www.amazon.com"
+  },
+  {
+    "title": "title6",
+    "desc": "There is no description for this product.",
+    "img": {
+      "1st": "",
+      "2nd": ""
+    },
+    "affiliateLink": "https://www.amazon.com"
+  },
+  {
+    "title": "title7",
+    "desc": "There is no description for this product.",
+    "img": {
+      "1st": "",
+      "2nd": ""
+    },
+    "affiliateLink": "https://www.amazon.com"
+  },
+  {
+    "title": "title8",
+    "desc": "There is no description for this product.",
+    "img": {
+      "1st": "",
+      "2nd": ""
+    },
+    "affiliateLink": "https://www.amazon.com"
+  },
+  {
+    "title": "title9",
+    "desc": "There is no description for this product.",
+    "img": {
+      "1st": "",
+      "2nd": ""
+    },
+    "affiliateLink": "https://www.amazon.com"
+  },
+  {
+    "title": "title10",
+    "desc": "There is no description for this product.",
+    "img": {
+      "1st": "",
+      "2nd": ""
+    },
+    "affiliateLink": "https://www.amazon.com"
+  },
+  {
+    "title": "title11",
+    "desc": "There is no description for this product.",
+    "img": {
+      "1st": "",
+      "2nd": ""
+    },
+    "affiliateLink": "https://www.amazon.com"
+  },
+  {
+    "title": "title12",
+    "desc": "There is no description for this product.",
+    "img": {
+      "1st": "",
+      "2nd": ""
+    },
+    "affiliateLink": "https://www.amazon.com"
+  },
+  {
+    "title": "title13",
+    "desc": "There is no description for this product.",
+    "img": {
+      "1st": "",
+      "2nd": ""
+    },
+    "affiliateLink": "https://www.amazon.com"
+  }
+]

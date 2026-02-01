@@ -1,0 +1,128 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 10px;
+  color: black;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: background-color 0.3s ease;
+  background-color: transparent;
+}
+
+.navbar.scrolled {
+  background-color: rgb(32, 28, 28);
+  color: gainsboro;
+}
+
+.navbar.scrolled .nav-links li a {
+  color: gainsboro !important;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-family: cursive;
+  letter-spacing: 0.1cm;
+  cursor: pointer;
+}
+
+.logo span {
+  text-transform: uppercase;
+  font-size: 10px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+}
+
+.nav-links li a {
+  position: relative;
+  text-decoration: none;
+  font-size: small;
+  letter-spacing: 0.05cm;
+  color: black;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links li a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 0;
+  height: 2px;
+  background-color: currentColor;
+  transition: width 0.3s ease-in-out;
+}
+
+.nav-links li a:hover::after {
+  width: 100%;
+}
+
+.nav-links li a:hover {
+  color: gray;
+}
+
+.menu-icon {
+  display: none;
+  font-size: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .menu-icon {
+    display: block;
+  }
+
+  .navbar {
+    padding: 15px 20px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    background-color: rgb(32, 28, 28);
+    display: none;
+    text-align: left;
+    padding: 20px;
+    gap: 0.5rem;
+    border-top: 0.1px solid gray;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .navbar.scrolled .menu-icon {
+    color: white !important;
+  }
+
+  .nav-links li {
+    margin: 10px 0;
+  }
+
+  .nav-links li a {
+    color: white;
+  }
+
+  .nav-links li a:hover {
+    color: gray !important;
+  }
+
+  .nav-links li a::after {
+    background-color: currentColor;
+  }
+}

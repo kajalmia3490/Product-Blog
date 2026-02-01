@@ -1,0 +1,142 @@
+.blog-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+}
+
+.blog-tags {
+  margin-bottom: 1rem;
+}
+
+.blog-tags a {
+  margin: 0 0.2rem;
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 4px 6px;
+  background-color: gainsboro;
+  border-radius: 4px;
+  -webkit-border-radius: 4px;
+  -moz-border-radius: 4px;
+  -ms-border-radius: 4px;
+  -o-border-radius: 4px;
+}
+
+.blog-tags a:hover {
+  text-decoration: underline;
+  background-color: white;
+  border-radius: 4px;
+  -webkit-border-radius: 4px;
+  -moz-border-radius: 4px;
+  -ms-border-radius: 4px;
+  -o-border-radius: 4px;
+}
+
+.blog-product-card {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  align-items: start;
+  justify-content: center;
+}
+
+.blog-product-images {
+  position: relative;
+  max-width: 350px;
+  flex: 1 1 400px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.blog-product-image {
+  height: 300px;
+  object-fit: cover;
+  transition: transform 0.3s ease-in-out;
+}
+
+.blog-product-image:hover {
+  transform: scale(1.03);
+}
+
+.nav-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 24px;
+  background-color: rgba(255, 255, 255, 0.8);
+  color: #333;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: background-color 0.2s;
+  z-index: 2;
+}
+
+.nav-button:hover {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+.nav-button.left {
+  left: 10px;
+}
+
+.nav-button.right {
+  right: 10px;
+}
+
+.blog-description {
+  flex: 1 1 300px;
+  text-align: left;
+  padding: 1rem 0;
+}
+
+.blog-product-title {
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 20px;
+  margin-bottom: 0.5rem;
+}
+
+.stock-status {
+  color: green;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.blog-product-btn {
+  padding: 7px 12px;
+  border: none;
+  background-color: #FFCE12;
+  border-radius: 4px;
+  -webkit-border-radius: 4px;
+  -moz-border-radius: 4px;
+  -ms-border-radius: 4px;
+  -o-border-radius: 4px;
+  margin-top: 1rem;
+  cursor: pointer;
+}
+
+.blog-product-btn:hover {
+  text-decoration: underline;
+}
+
+/* Responsive for small screens */
+@media (max-width: 768px) {
+  .blog-product-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .blog-description {
+    text-align: left;
+  }
+}

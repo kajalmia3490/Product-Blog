@@ -1,0 +1,29 @@
+.fb-footer {
+  background-color: #f0f2f5;
+  padding: 40px 0 20px 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 14px;
+  color: #606770;
+  text-align: center;
+}
+
+.fb-footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 10px;
+}
+
+.fb-footer-top a {
+  color: #606770;
+  text-decoration: none;
+}
+
+.fb-footer-top a:hover {
+  text-decoration: underline;
+}
+
+.fb-footer-bottom {
+  color: #90949c;
+}
